@@ -5,12 +5,6 @@ A place for ideas until they can be worked on.
 You want to be able to see the output by pointing your mobile device at the building and/or clicking on a 3D model of the building.
 
 
-### Problems associated traditional methods
-
-The 'traditional' approach is to grab all the data and suck it into a database. This very often requires a person knowledgeable in setting up databases. This may also require setting up a server and initiating processes that cost money and are not open source.
-
-Data may be comprised of small data sets from a variety of sources. Massaging the data so that it all mixes nicly may be more trouble than it's worth.
-
 ## Links of Interest / Graphing Knowledge
 
 What's out there that we want to meet or exceed?
