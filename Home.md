@@ -2,16 +2,6 @@ A place for ideas until they can be worked on.
 
 ---
 
-## Concepts
-
-You want to
-
-* Visualize and query various remote static data sets on the web in 3D
-* 'Tween' the data into various before and after positions
-* View associated text data and be able to click on any available links in that data
-* Add, edit and save overrides and/or additional data alongside the given data
-* Any remote data is refreshed at with a page reload
-
 ### Augmented Reality and Augmented 3D
 
 * You want to be able to look at any component in a building or its model and visualize many its aspects such as
