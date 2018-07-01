@@ -16,42 +16,13 @@ A place for ideas until they can be worked on.
 
 You want to be able to see the output by pointing your mobile device at the building and/or clicking on a 3D model of the building.
 
-### Assemblies and components
 
-The assembly and disassembly of a number of components into a finished assembly as visualized in 3D is a relatively unexplored territory
-
-The traditional methods - large sheets of paper with numerous numbered drawings - requires expert drawing capabilities and extensive project management in order to produce
 
 ### Problems associated traditional methods
 
 The 'traditional' approach is to grab all the data and suck it into a database. This very often requires a person knowledgeable in setting up databases. This may also require setting up a server and initiating processes that cost money and are not open source.
 
 Data may be comprised of small data sets from a variety of sources. Massaging the data so that it all mixes nicly may be more trouble than it's worth.
-
-## Features
-
-* Reads and parses for data a static remote HTML page full of data
-* Scrapes data for data and links to use as nodes
-* Sources favicons for each node to use as visual node identifier
-* Displays nodes in alphabetic 3D order using a sparse matrix
-* Supplies textual data for each node upon a mouseover
-	* text may contain clickable links
-
-
-## Road Map
-
-* Add data to existing from here
-	* https://en.wikipedia.org/wiki/Comparison_of_computer-aided_design_editors
-* Build 3D Periodic Table
-
-## Issues
-
-Not working on mobile devices
-
-Possible fixes here:
-
-* https://discourse.threejs.org/t/drag-and-drop-on-touch-devices-not-working-three-dragcontrols/671/5
-* https://github.com/PiusNyakoojo/SwipeControls/blob/master/SwipeControls.js
 
 ## Links of Interest / Graphing Knowledge
 
