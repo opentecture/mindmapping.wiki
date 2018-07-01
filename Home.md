@@ -16,11 +16,6 @@ A place for ideas until they can be worked on.
 
 You want to be able to see the output by pointing your mobile device at the building and/or clicking on a 3D model of the building.
 
-### Textual data represented in 3D
-
-There's a multitude of static text data on the web - goodly portions of which offer greats insights when graphed in 2D or 3D
-
-
 ### Assemblies and components
 
 The assembly and disassembly of a number of components into a finished assembly as visualized in 3D is a relatively unexplored territory
