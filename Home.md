@@ -2,20 +2,7 @@ A place for ideas until they can be worked on.
 
 ---
 
-### Augmented Reality and Augmented 3D
-
-* You want to be able to look at any component in a building or its model and visualize many its aspects such as
-	* Building codes
-	* Warrantees for the photovoltaic
-	* Catalog numbers of the windows
-	* Design intents
-	* CAD parameters
-	* Repair records
-	* Kilowatt hours require in December
-	* The music currently be streamed to adjacent space
-
 You want to be able to see the output by pointing your mobile device at the building and/or clicking on a 3D model of the building.
-
 
 
 ### Problems associated traditional methods
