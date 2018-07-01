@@ -12,6 +12,10 @@ You want to be able to see the output by pointing your mobile device at the buil
 
 * https://en.wikipedia.org/wiki/Ontology_(information_science)
 
+---
+
+When possible, work is framed as [Issues](https://github.com/opentecture/mindmapping/issues).
+
 
 
 
